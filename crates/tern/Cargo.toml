@@ -1,0 +1,10 @@
+[package]
+name = "tern"
+description = "Diff two SQL schema files and print what changed."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
